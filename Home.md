@@ -1,9 +1,10 @@
-Attention! This project is temporally frozen.
+**Attention!** This project is temporally frozen.
 All education activity is moved to the new project of [Intel Lab's](http://ilab.fizteh.ru) called [MIPT-MIPS](http://code.google.com/p/mipt-mips).
 
-Attention! This project has been moved from GoogleCode repository.
+**Attention!** This project has been moved from GoogleCode repository.
 All wiki pages are available in "wiki" branch.
-All downloads can be requested from Pavel Kryukov.
+For lectures on Computer Architecture please go to [MIPT-MIPS](http://code.google.com/p/mipt-mips).
+All other downloads can be requested from Pavel Kryukov.
 
 ## Functional and performance simulation of a Multimedia Digital Signal Processor (MDSP)
 
